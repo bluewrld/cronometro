@@ -3,28 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TodoList</title>
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="style.css">
+    <title>Cronômetro</title>
+    <link rel="icon" href="./assets/styles/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./assets/styles/style.css">
 </head>
 <body>
     <header>
-        <h1>TodoList</h1>
+        <h1>Cronômetro</h1>
     </header>
 
     <main>
         <section>
-            <form id="todo-form">
-                <input type="text" id="todo-input" placeholder="Adicione uma nova tarefa" required>
-                <button type="submit" id="btn-submit">Adicionar</button>
-            </form>
-        </section>
-        <hr>
-        <section>
-            <h2>Suas Tarefas</h2>
-            <ul id="todo-list">
-                <!-- Tarefas serão adicionadas aqui -->
-            </ul>
+            <p class="relogio">00:00:00</p>
+            <p>
+                <button class="iniciar">Iniciar</button>
+                <button class="pausar">Pausar</button>
+                <button class="zerar">Zerar</button>
+            </p>
         </section>
     </main>
 
@@ -34,6 +29,6 @@
         </p>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="./assets/scripts/script.js"></script>
 </body>
 </html>
